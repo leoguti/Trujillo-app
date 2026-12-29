@@ -39,7 +39,7 @@ const _instagramUrl = 'https://www.instagram.com/muni.trujillo';
 const _xTwitterUrl = 'https://x.com/MPT_Trujillo';
 const _tiktokUrl = 'https://www.tiktok.com/@munitrujillo';
 const _youtubeUrl = 'https://www.youtube.com/@muniprovincialtrujillo';
-const _webBaseUrl = 'https://trujillo.trufi.dev';
+const _webBaseUrl = 'https://miruta.munitrujillo.gob.pe';
 
 final _analyticsHeader = AnalyticsHeaderProvider();
 
@@ -48,7 +48,7 @@ final _analyticsHeader = AnalyticsHeaderProvider();
 // up and renders the "Live buses" toggle + map layer + LIVE badges.
 final List<IRoutingProvider> _routingEngines = [
   Otp28RoutingProvider(
-    endpoint: 'https://otp.trujillo.trufi.dev',
+    endpoint: 'https://otp.miruta.munitrujillo.gob.pe',
     displayName: 'OTP 2.8',
     planHeaderProvider: _analyticsHeader.provider,
     showWheelchairOption: false,
@@ -218,7 +218,7 @@ void main() {
         BlocProvider(
           create: (_) => SearchLocationsCubit(
             searchLocationService: PhotonSearchService(
-              baseUrl: 'https://photon.trujillo.trufi.dev',
+              baseUrl: 'https://photon.miruta.munitrujillo.gob.pe',
               biasLatitude: _defaultCenter.latitude,
               biasLongitude: _defaultCenter.longitude,
               boundingBox: const [-79.1233, -8.2240, -78.6850, -7.8528],
