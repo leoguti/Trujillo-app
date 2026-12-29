@@ -35,6 +35,7 @@
                 <action android:name="android.intent.action.VIEW"/>
                 <category android:name="android.intent.category.DEFAULT"/>
                 <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="https" android:host="miruta.munitrujillo.gob.pe"/>
                 <data android:scheme="https" android:host="trujillo.trufi.dev"/>
             </intent-filter>
         </activity>

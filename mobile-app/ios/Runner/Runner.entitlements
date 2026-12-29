@@ -4,6 +4,7 @@
 <dict>
 	<key>com.apple.developer.associated-domains</key>
 	<array>
+		<string>applinks:miruta.munitrujillo.gob.pe</string>
 		<string>applinks:trujillo.trufi.dev</string>
 	</array>
 </dict>
